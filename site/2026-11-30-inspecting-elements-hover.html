@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
+    <title>TIL - til.diegoallen.me</title>
+    
+        <meta name="category" content="chrome">
+        <link rel="stylesheet" href="highlighting.css" />
+        <link rel="stylesheet" href="til.css" />
+        <script src="index.js"></script>
+        
+  </head>
+  <body>
+    <div class="container">
+      <main class="note"><div class="note-nav"><a href="../index.html">← All notes</a></div><p class="note-meta">chrome · <time datetime="2026-11-30">2026-11-30</time></p><h1>Inspecting elements that only appear on hover</h1>
+<ol>
+<li>Execute <code>debugger</code> inside a <code>setTimeout</code> handler with a few seconds.</li>
+<li>Go and hover or interact with the element you want to inspect.</li>
+<li>When the debugger breakpoint hits the UI elements are frozen and you can easily inspect.</li>
+</ol>
+<p><code>setTimeout(() =&gt; { debugger; }, 3000)</code></p></main>
+    </div>
+  </body>
+</html>
